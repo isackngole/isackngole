@@ -1,11 +1,32 @@
 <h1 align="center">Hi 👋, I'm Isack ngole</h1>
 <h3 align="center">Detail-oriented Full Stack Developer, Data Quality Specialist, and Swahili AI Language Trainer with a unique technical foundation spanning Computer Science, Data Science, and linguistic expertise. Expert at navigating multi-page technical guidelines (50+ pages) to deliver 100% data accuracy for complex Large Language Model (LLM) training and optimization. Proven track record in RLHF pipelines, advanced web scraping, semantic segmentation, and professional software development environments. A native Swahili speaker with full professional English proficiency, adept at handling high-volume data validation, localization, and high-fidelity code evaluation in fast-paced, remote settings</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=isackngole&label=Profile%20views&color=0e75b6&style=flat" alt="isackngole" /> </p>
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <!-- LEFT SIDE: Views and GitHub Stats -->
+      <p align="left"> 
+        <img src="https://komarev.com/ghpvc/?username=isackngole&label=Profile%20views&color=0e75b6&style=flat" alt="isackngole" /> 
+      </p>
+      <p align="left">
+        <img src="https://github-readme-stats.vercel.app/api?username=isackngole&show_icons=true&theme=radical" alt="Isack Ngole's GitHub Stats" />
+      </p>
+    </td>
+    <td valign="top" width="50%">
+      <!-- RIGHT SIDE: Photo and LeetCode Stats -->
+      <p align="center">
+        <!-- REPLACE THE URL BELOW WITH YOUR ACTUAL PHOTO URL -->
+        <img src="https://raw.githubusercontent.com/isackngole/isackngole/main/profile.jpg" alt="Isack Ngole" width="200" />
+      </p>
+      <p align="center">
+        <!-- LeetCode Stats Card -->
+        <img src="https://leetcard.jacoblin.cool/ISACKNGOLE?theme=dark&font=Karma&ext=heatmap" alt="Isack's LeetCode Stats" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=isackngole&show_icons=true&theme=radical" alt="Isack Ngole's GitHub Stats" />
-</p>
+
 
 - 📫 How to reach me **yaripongole@gmail.com**
 
